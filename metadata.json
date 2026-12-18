@@ -1,0 +1,8 @@
+{
+  "name": "NewsNow",
+  "description": "Live Malaysian newsroom curation across EN, BM, ZH, and Tamil sources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
